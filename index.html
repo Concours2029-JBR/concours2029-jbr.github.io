@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backyard &amp; Concours de tambours 2029 – Jeunesse de Bremblens-Romanel</title>
+<meta name="description" content="Backyard du 17 avril 2027 au stand de tir de Romanel-sur-Morges et candidature de la Jeunesse de Bremblens-Romanel pour le Concours de tambours 2029.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #E5416A;
+    --rose-fonce: #C42652;
+    --vert: #8CC63F;
+    --vert-fonce: #2B4F14;
+    --encre: #1F1A1C;
+    --fond: #FFF4F6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--encre);
+    background: var(--fond);
+  }
+  .display { font-family: 'Luckiest Guy', cursive; font-weight: 400; letter-spacing: 0.5px; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+
+  /* En-tête */
+  header {
+    background: var(--rose);
+    color: #fff;
+    text-align: center;
+    padding: 36px 0 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  header .drum { width: 92px; height: 84px; margin: 0 auto 8px; display: block; }
+  header h1 {
+    margin: 0;
+    color: var(--vert);
+    text-shadow: 3px 3px 0 var(--vert-fonce);
+    line-height: 0.95;
+    font-size: clamp(42px, 12vw, 64px);
+  }
+  header h1 small { display: block; font-size: 0.42em; margin: 6px 0 4px; }
+  header .village { display: block; font-size: 0.4em; margin-top: 10px; }
+  header .annee { display: block; font-size: 0.8em; margin-top: 10px; }
+  .pill {
+    display: inline-block;
+    margin-top: 22px;
+    background: #fff;
+    color: var(--rose-fonce);
+    padding: 10px 22px 6px;
+    border-radius: 999px;
+    box-shadow: 0 4px 0 var(--vert-fonce);
+    font-size: 20px;
+  }
+
+  /* Navigation */
+  nav { background: var(--vert-fonce); }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+  nav a {
+    display: block;
+    padding: 14px 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+    min-height: 44px;
+  }
+  nav a:hover, nav a:focus { color: var(--vert); }
+
+  /* Sections */
+  section { padding: 44px 0 12px; }
+  h2 {
+    font-family: 'Luckiest Guy', cursive;
+    font-weight: 400;
+    color: var(--rose-fonce);
+    font-size: clamp(30px, 8vw, 40px);
+    line-height: 1.05;
+    margin: 0 0 6px;
+  }
+  .kicker { font-weight: 900; color: var(--vert-fonce); text-transform: uppercase; letter-spacing: 1.5px; font-size: 14px; margin: 0 0 6px; }
+  h3 { font-size: 21px; margin: 28px 0 8px; color: var(--vert-fonce); font-weight: 900; }
+  p { margin: 0 0 14px; }
+
+  .infos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin: 20px 0 8px;
+  }
+  .info {
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 16px;
+    border: 2px solid #F6C9D5;
+  }
+  .info span { display: block; font-size: 13px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; color: var(--rose-fonce); }
+  .info strong { font-size: 18px; font-weight: 900; }
+
+  ol.etapes { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; counter-reset: etape; }
+  ol.etapes li {
+    counter-increment: etape;
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 16px 14px 64px;
+    position: relative;
+    box-shadow: 0 3px 0 #F6C9D5;
+  }
+  ol.etapes li::before {
+    content: counter(etape);
+    position: absolute;
+    left: 14px; top: 14px;
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--vert);
+    color: var(--vert-fonce);
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 20px;
+    display: flex; align-items: center; justify-content: center;
+    padding-top: 3px;
+  }
+  ol.etapes strong { display: block; font-size: 18px; }
+
+  .highlander {
+    background: var(--vert-fonce);
+    color: #fff;
+    text-align: center;
+    border-radius: 20px;
+    padding: 26px 20px 22px;
+    margin: 26px 0;
+  }
+  .highlander .display { color: var(--vert); font-size: clamp(34px, 10vw, 48px); line-height: 1; display: block; }
+  .highlander p { margin: 10px 0 0; }
+
+  .contact {
+    background: #fff;
+    border: 3px dashed var(--rose);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 0 8px;
+  }
+  .contact h3 { margin-top: 0; color: var(--rose-fonce); }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+    min-height: 48px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: var(--rose-fonce);
+    color: #fff;
+    font-weight: 900;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  .btn:hover, .btn:focus { background: #A31D44; }
+
+  .separateur { display: flex; justify-content: center; gap: 18px; padding: 26px 0 0; }
+  .separateur svg { width: 28px; height: 40px; }
+
+  .dates { display: grid; gap: 12px; margin: 18px 0; }
+  .date {
+    display: flex; align-items: center; gap: 16px;
+    background: var(--vert);
+    color: var(--vert-fonce);
+    border-radius: 18px;
+    padding: 12px 18px;
+    box-shadow: 0 4px 0 var(--vert-fonce);
+  }
+  .date.vedette { background: var(--vert-fonce); color: #fff; box-shadow: 0 4px 0 #1A3009; }
+  .date .jour { font-family: 'Luckiest Guy', cursive; font-size: 40px; line-height: 1; min-width: 56px; text-align: center; padding-top: 4px; }
+  .date.vedette .jour { color: var(--vert); }
+  .date strong { display: block; font-size: 18px; font-weight: 900; }
+  .date small { font-size: 15px; font-weight: 700; }
+
+  footer {
+    margin-top: 40px;
+    background: var(--rose);
+    color: #fff;
+    text-align: center;
+    padding: 28px 0 34px;
+    font-weight: 800;
+  }
+  footer .display { color: var(--vert); text-shadow: 2px 2px 0 var(--vert-fonce); font-size: 26px; display: block; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <svg class="drum" aria-hidden="true" viewBox="0 0 120 110" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><line x1="16" y1="8" x2="66" y2="44"/><line x1="104" y1="8" x2="54" y2="44"/><circle cx="16" cy="8" r="4" fill="#8CC63F"/><circle cx="104" cy="8" r="4" fill="#8CC63F"/><ellipse cx="60" cy="52" rx="45" ry="12"/><path d="M15 52 V90 A45 12 0 0 0 105 90 V52"/><path d="M15 60 A45 12 0 0 0 105 60"/><path d="M15 82 A45 12 0 0 0 105 82"/><path d="M24 68 L36 79 L48 70 L60 82 L72 70 L84 79 L96 68"/></svg>
+    <h1 class="display">Concours<small>de</small>Tambours<span class="village">Bremblens-Romanel</span><span class="annee">? 2029 ?</span></h1>
+    <p class="pill display">Soutenez notre candidature !</p>
+  </div>
+</header>
+
+<nav aria-label="Sections de la page">
+  <ul>
+    <li><a href="#backyard">La Backyard</a></li>
+    <li><a href="#concours">Le concours</a></li>
+    <li><a href="#dates">Les dates</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ============ 1. LA BACKYARD ============ -->
+  <section id="backyard">
+    <div class="wrap">
+      <p class="kicker">Samedi 17 avril 2027</p>
+      <h2>La Backyard, c'est quoi ?</h2>
+      <p>Une course pas comme les autres : ici, ce n'est pas le plus rapide qui gagne, c'est <strong>le plus endurant</strong>.</p>
+
+      <div class="infos">
+        <div class="info"><span>Lieu</span><strong>Stand de tir, Romanel-sur-Morges</strong></div>
+        <div class="info"><span>Course</span><strong>9 h 30 – 18 h</strong></div>
+        <div class="info"><span>Après l'effort</span><strong>Soirée bar dès 18 h 30</strong></div>
+      </div>
+
+      <h3>Le principe</h3>
+      <ol class="etapes">
+        <li><strong>Une boucle par heure</strong>Au signal de départ, tous les participants s'élancent ensemble pour une boucle de 6,25 km, à terminer en moins d'une heure.</li>
+        <li><strong>On attend le prochain départ</strong>Boucle terminée ? On souffle, on boit, on mange… et on attend l'heure pile pour repartir tous ensemble.</li>
+        <li><strong>Et on recommence</strong>Boucle après boucle, heure après heure, tant que les jambes suivent.</li>
+        <li><strong>Des malus pour finir</strong>En fin de course, des malus viendront corser les dernières boucles, pour départager les plus coriaces.</li>
+      </ol>
+
+      <div class="highlander">
+        <span class="display">Il n'en restera qu'UN !</span>
+        <p>Le dernier à tenir debout sera sacré roi (ou reine) de la Backyard.</p>
+      </div>
+
+      <div class="contact">
+        <h3>Inscriptions &amp; règlement</h3>
+        <p>Pour vous inscrire ou pour toute question sur le règlement, contactez <strong>Gaël Renfer</strong>.</p>
+        <a class="btn" href="tel:+41763950566">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          076 395 05 66
+        </a>
+      </div>
+    </div>
+
+    <div class="separateur" aria-hidden="true">
+      <svg viewBox="0 0 40 60" fill="#E5416A"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg>
+      <svg viewBox="0 0 40 60" fill="#8CC63F"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg>
+      <svg viewBox="0 0 40 60" fill="#E5416A"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ 2. LE CONCOURS ============ -->
+  <section id="concours">
+    <div class="wrap">
+      <p class="kicker">Notre candidature</p>
+      <h2>Le Concours de tambours 2029</h2>
+      <p>Nous sommes une équipe de jeunes de la Jeunesse de Bremblens-Romanel, motivés et prêts à retrousser nos manches : nous souhaitons accueillir le Concours de tambours en 2029.</p>
+      <p>Notre objectif est simple : offrir à toutes les jeunesses une fête à la hauteur de l'événement. Des concours de qualité, une ambiance chaleureuse, et surtout des souvenirs que chacun gardera longtemps.</p>
+      <p>Organiser un tel événement demande beaucoup de travail, d'énergie… et de moyens. C'est pourquoi nous mettons sur pied plusieurs soirées et animations pour financer notre projet et le faire connaître. Chaque participation, chaque verre partagé et chaque coup de main nous rapproche de 2029.</p>
+      <p><strong>Venez nous soutenir, faites passer le mot, et rendez-vous en 2029 !</strong></p>
+    </div>
+  </section>
+
+  <!-- ============ 3. LES DATES ============ -->
+  <section id="dates">
+    <div class="wrap">
+      <p class="kicker">Au stand de tir de Romanel-sur-Morges</p>
+      <h2>Nos prochains rendez-vous</h2>
+      <div class="dates">
+        <div class="date"><span class="jour">9</span><div><strong>Vendredi 9 avril 2027</strong><small>Soirée afterwork – dès 19 h</small></div></div>
+        <div class="date vedette"><span class="jour">17</span><div><strong>Samedi 17 avril 2027</strong><small>Backyard 9 h 30 – 18 h · Soirée bar dès 18 h 30</small></div></div>
+        <div class="date"><span class="jour">23</span><div><strong>Vendredi 23 avril 2027</strong><small>Soirée afterwork – dès 19 h</small></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="display">Jeunesse de Bremblens-Romanel</span>
+    Candidate au Concours de tambours 2029
+  </div>
+</footer>
+
+</body>
+</html>
