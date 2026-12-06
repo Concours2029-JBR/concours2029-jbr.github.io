@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos partenaires – Concours de tambours 2029 – Jeunesse de Bremblens-Romanel</title>
+<meta name="description" content="Les partenaires de la candidature de la Jeunesse de Bremblens-Romanel au Concours de tambours 2029, et le dossier de sponsoring à télécharger.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #E5416A;
+    --rose-fonce: #C42652;
+    --vert: #8CC63F;
+    --vert-fonce: #2B4F14;
+    --encre: #1F1A1C;
+    --fond: #FFF4F6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Nunito', system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--encre);
+    background: var(--fond);
+  }
+  .display { font-family: 'Luckiest Guy', cursive; font-weight: 400; letter-spacing: 0.5px; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+
+  /* En-tête */
+  header {
+    background: var(--rose);
+    color: #fff;
+    text-align: center;
+    padding: 36px 0 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  header .drum { width: 92px; height: 84px; margin: 0 auto 8px; display: block; }
+  header h1 {
+    margin: 0;
+    color: var(--vert);
+    text-shadow: 3px 3px 0 var(--vert-fonce);
+    line-height: 0.95;
+    font-size: clamp(42px, 12vw, 64px);
+  }
+  header h1 small { display: block; font-size: 0.42em; margin: 6px 0 4px; }
+  header .village { display: block; font-size: 0.4em; margin-top: 10px; }
+  header .annee { display: block; font-size: 0.8em; margin-top: 10px; }
+  .pill {
+    display: inline-block;
+    margin-top: 22px;
+    background: #fff;
+    color: var(--rose-fonce);
+    padding: 10px 22px 6px;
+    border-radius: 999px;
+    box-shadow: 0 4px 0 var(--vert-fonce);
+    font-size: 20px;
+  }
+
+  /* Navigation */
+  nav { background: var(--vert-fonce); }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; }
+  nav a {
+    display: block;
+    padding: 14px 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+    min-height: 44px;
+  }
+  nav a:hover, nav a:focus { color: var(--vert); }
+
+  /* Sections */
+  section { padding: 44px 0 12px; }
+  h2 {
+    font-family: 'Luckiest Guy', cursive;
+    font-weight: 400;
+    color: var(--rose-fonce);
+    font-size: clamp(30px, 8vw, 40px);
+    line-height: 1.05;
+    margin: 0 0 6px;
+  }
+  .kicker { font-weight: 900; color: var(--vert-fonce); text-transform: uppercase; letter-spacing: 1.5px; font-size: 14px; margin: 0 0 6px; }
+  h3 { font-size: 21px; margin: 28px 0 8px; color: var(--vert-fonce); font-weight: 900; }
+  p { margin: 0 0 14px; }
+
+  .infos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin: 20px 0 8px;
+  }
+  .info {
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 16px;
+    border: 2px solid #F6C9D5;
+  }
+  .info span { display: block; font-size: 13px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; color: var(--rose-fonce); }
+  .info strong { font-size: 18px; font-weight: 900; }
+
+  ol.etapes { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; counter-reset: etape; }
+  ol.etapes li {
+    counter-increment: etape;
+    background: #fff;
+    border-radius: 16px;
+    padding: 14px 16px 14px 64px;
+    position: relative;
+    box-shadow: 0 3px 0 #F6C9D5;
+  }
+  ol.etapes li::before {
+    content: counter(etape);
+    position: absolute;
+    left: 14px; top: 14px;
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--vert);
+    color: var(--vert-fonce);
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 20px;
+    display: flex; align-items: center; justify-content: center;
+    padding-top: 3px;
+  }
+  ol.etapes strong { display: block; font-size: 18px; }
+
+  .highlander {
+    background: var(--vert-fonce);
+    color: #fff;
+    text-align: center;
+    border-radius: 20px;
+    padding: 26px 20px 22px;
+    margin: 26px 0;
+  }
+  .highlander .display { color: var(--vert); font-size: clamp(34px, 10vw, 48px); line-height: 1; display: block; }
+  .highlander p { margin: 10px 0 0; }
+
+  .contact {
+    background: #fff;
+    border: 3px dashed var(--rose);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 0 8px;
+  }
+  .contact h3 { margin-top: 0; color: var(--rose-fonce); }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+    min-height: 48px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: var(--rose-fonce);
+    color: #fff;
+    font-weight: 900;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  .btn:hover, .btn:focus { background: #A31D44; }
+
+  .separateur { display: flex; justify-content: center; gap: 18px; padding: 26px 0 0; }
+  .separateur svg { width: 28px; height: 40px; }
+
+  .dates { display: grid; gap: 12px; margin: 18px 0; }
+  .date {
+    display: flex; align-items: center; gap: 16px;
+    background: var(--vert);
+    color: var(--vert-fonce);
+    border-radius: 18px;
+    padding: 12px 18px;
+    box-shadow: 0 4px 0 var(--vert-fonce);
+  }
+  .date.vedette { background: var(--vert-fonce); color: #fff; box-shadow: 0 4px 0 #1A3009; }
+  .date .jour { font-family: 'Luckiest Guy', cursive; font-size: 40px; line-height: 1; min-width: 56px; text-align: center; padding-top: 4px; }
+  .date.vedette .jour { color: var(--vert); }
+  .date strong { display: block; font-size: 18px; font-weight: 900; }
+  .date small { font-size: 15px; font-weight: 700; }
+
+  footer {
+    margin-top: 40px;
+    background: var(--rose);
+    color: #fff;
+    text-align: center;
+    padding: 28px 0 34px;
+    font-weight: 800;
+  }
+  footer .display { color: var(--vert); text-shadow: 2px 2px 0 var(--vert-fonce); font-size: 26px; display: block; margin-bottom: 4px; }
+
+  nav a[aria-current="page"] { color: var(--vert); }
+  header.petit { padding: 28px 0 34px; }
+  header.petit h1 { font-size: clamp(38px, 11vw, 56px); }
+  .partenaires { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 18px 0 8px; }
+  .partenaire { background: #fff; border-radius: 16px; border: 2px solid #F6C9D5; padding: 16px; text-align: center; font-weight: 900; }
+  .partenaire img { max-width: 100%; max-height: 80px; display: block; margin: 0 auto 8px; }
+  .vide { background: #fff; border: 3px dashed var(--vert); border-radius: 20px; padding: 22px 20px; text-align: center; margin: 18px 0 8px; }
+  .vide .display { color: var(--vert-fonce); font-size: 26px; display: block; margin-bottom: 6px; }
+  ul.liste { padding-left: 20px; margin: 0 0 14px; }
+  ul.liste li { margin-bottom: 6px; }
+  .telecharger { text-align: center; margin: 24px 0 8px; }
+  .telecharger small { display: block; margin-top: 8px; font-weight: 700; color: #6B5A60; }
+  .btn.vert { background: var(--vert-fonce); }
+  .btn.vert:hover, .btn.vert:focus { background: #1A3009; }
+  .contact .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+</style>
+</head>
+<body>
+
+<header class="petit">
+  <div class="wrap">
+    <svg class="drum" aria-hidden="true" viewBox="0 0 120 110" fill="none" stroke="#8CC63F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><line x1="16" y1="8" x2="66" y2="44"/><line x1="104" y1="8" x2="54" y2="44"/><circle cx="16" cy="8" r="4" fill="#8CC63F"/><circle cx="104" cy="8" r="4" fill="#8CC63F"/><ellipse cx="60" cy="52" rx="45" ry="12"/><path d="M15 52 V90 A45 12 0 0 0 105 90 V52"/><path d="M15 60 A45 12 0 0 0 105 60"/><path d="M15 82 A45 12 0 0 0 105 82"/><path d="M24 68 L36 79 L48 70 L60 82 L72 70 L84 79 L96 68"/></svg>
+    <h1 class="display">Nos partenaires<span class="annee">Concours de tambours 2029</span></h1>
+  </div>
+</header>
+
+<nav aria-label="Navigation du site">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="#confiance">Ils nous font confiance</a></li>
+    <li><a href="#devenir">Devenir partenaire</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ============ 1. ILS NOUS FONT CONFIANCE ============ -->
+  <section id="confiance">
+    <div class="wrap">
+      <p class="kicker">Merci à eux</p>
+      <h2>Ils nous font confiance</h2>
+      <p>Ces entreprises soutiennent notre candidature en nous accompagnant lors de nos événements d'avril 2027.</p>
+
+      <!-- Ajouter un partenaire : copier le bloc ci-dessous dans <div class="partenaires">, puis supprimer le bloc "vide".
+      <div class="partenaires">
+        <a class="partenaire" href="https://site-du-partenaire.ch" target="_blank" rel="noopener">
+          <img src="logos/nom-du-logo.png" alt="Logo du partenaire">
+          Nom du partenaire
+        </a>
+      </div>
+      -->
+
+      <div class="vide">
+        <span class="display">Votre entreprise ici ?</span>
+        <p>Nos premiers partenaires seront présentés ici très prochainement. Rejoignez l'aventure et devenez l'un d'eux !</p>
+        <a class="btn" href="#devenir">Devenir partenaire</a>
+      </div>
+    </div>
+
+    <div class="separateur" aria-hidden="true">
+      <svg viewBox="0 0 40 60" fill="#E5416A"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg>
+      <svg viewBox="0 0 40 60" fill="#8CC63F"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg>
+      <svg viewBox="0 0 40 60" fill="#E5416A"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ 2. DEVENIR PARTENAIRE ============ -->
+  <section id="devenir">
+    <div class="wrap">
+      <p class="kicker">Entreprises</p>
+      <h2>Devenir partenaire</h2>
+      <p>Pour financer notre candidature, nous organisons trois événements en avril 2027 au stand de tir de Romanel-sur-Morges. Nous recherchons des <strong>fournisseurs de boissons</strong> prêts à nous accompagner.</p>
+
+      <h3>Ce que nous recherchons</h3>
+      <ul class="liste">
+        <li>Des stocks de boissons livrés sur place ou à retirer</li>
+        <li>Une facturation au prix de revient des seules quantités consommées</li>
+        <li>La reprise des invendus après chaque événement</li>
+      </ul>
+
+      <h3>Ce que vous y gagnez</h3>
+      <ul class="liste">
+        <li><strong>Fournisseur du Concours de tambours 2029</strong> si notre candidature est retenue : trois jours de fête et plusieurs centaines à plus d'un millier de visiteurs</li>
+        <li><strong>Visibilité dès 2027</strong> sur cette page, accessible depuis le QR code de nos flyers</li>
+      </ul>
+
+      <div class="telecharger">
+        <a class="btn vert" href="dossier-sponsoring-concours-tambours-2029.pdf" download>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger le dossier de sponsoring
+        </a>
+        <small>Fichier PDF</small>
+      </div>
+
+      <div class="contact">
+        <h3>Personne de contact</h3>
+        <p><strong>Quentin Lemaire</strong>, responsable sponsoring et partenariats</p>
+        <div class="btns">
+          <a class="btn" href="mailto:quentinlemaire1907@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>E-mail</a>
+          <a class="btn" href="tel:+41762806827"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>076 280 68 27</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="display">Jeunesse de Bremblens-Romanel</span>
+    Candidate au Concours de tambours 2029
+  </div>
+</footer>
+
+</body>
+</html>
