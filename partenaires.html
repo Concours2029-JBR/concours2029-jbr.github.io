@@ -219,6 +219,33 @@
   .btn.vert { background: var(--vert-fonce); }
   .btn.vert:hover, .btn.vert:focus { background: #1A3009; }
   .contact .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  /* Formulaire « Devenir partenaire » (fenêtre) */
+  button.btn { border: none; font-family: inherit; cursor: pointer; }
+  button.btn:disabled { opacity: 0.6; cursor: wait; }
+  .cta-formulaire { margin: 22px 0 6px; }
+  #form-partenaire { border: none; border-radius: 20px; padding: 0; width: min(560px, calc(100% - 24px)); max-height: calc(100% - 24px); overflow: auto; color: var(--encre); background: #fff; box-shadow: 0 10px 40px rgba(0,0,0,0.25); }
+  #form-partenaire::backdrop { background: rgba(31, 26, 28, 0.55); }
+  .dialog-corps { padding: 22px 20px 24px; }
+  .dialog-tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .dialog-tete h2 { margin: 0; }
+  .fermer { flex: none; width: 44px; height: 44px; border-radius: 50%; border: none; background: #F6E3E8; color: var(--rose-fonce); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+  .fermer:hover, .fermer:focus { background: #F0CBD5; }
+  .champs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; margin: 16px 0 10px; }
+  .champ { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .champ.large { grid-column: 1 / -1; }
+  .champ label { font-weight: 800; font-size: 15px; }
+  .champ input, .champ textarea { box-sizing: border-box; width: 100%; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border: 2px solid #D9C4CB; border-radius: 12px; background: #fff; color: var(--encre); }
+  .champ input:focus, .champ textarea:focus { outline: 3px solid var(--vert); outline-offset: 1px; border-color: var(--vert-fonce); }
+  .champ textarea { min-height: 120px; resize: vertical; }
+  .champ small, .mention { color: #555; font-size: 14px; }
+  .mention a { color: var(--rose-fonce); font-weight: 800; }
+  .piege { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .statut { font-weight: 800; color: var(--rose-fonce); margin: 10px 0 0; }
+  .statut a { color: var(--rose-fonce); }
+  #merci { text-align: center; }
+  #merci .display { color: var(--vert-fonce); font-size: 30px; display: block; margin: 6px 0 8px; }
+  @media (max-width: 480px) { .champs { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -259,7 +286,7 @@
       <div class="vide">
         <span class="display">Votre entreprise ici ?</span>
         <p>Nos premiers partenaires seront présentés ici très prochainement. Rejoignez l'aventure et devenez l'un d'eux !</p>
-        <a class="btn" href="#devenir">Devenir partenaire</a>
+        <button type="button" class="btn" data-ouvrir-formulaire>Devenir partenaire</button>
       </div>
     </div>
 
@@ -289,6 +316,10 @@
         <li><strong>Fournisseur du Concours de tambours 2029</strong> si notre candidature est retenue : trois jours de fête et plusieurs centaines à plus d'un millier de visiteurs</li>
         <li><strong>Visibilité dès 2027</strong> sur cette page, accessible depuis le QR code de nos flyers</li>
       </ul>
+
+      <p class="cta-formulaire">
+        <button type="button" class="btn" data-ouvrir-formulaire>Devenir partenaire</button>
+      </p>
 
       <div class="telecharger">
         <a class="btn vert" href="dossier-sponsoring-concours-tambours-2029.pdf" download>
@@ -325,14 +356,157 @@
 </footer>
 
 <!-- ===== Compteur de visites anonyme (totaux par jour dans Google Sheets) ===== -->
+<!-- ===== Fenêtre « Devenir partenaire » ===== -->
+<dialog id="form-partenaire" aria-labelledby="titre-formulaire">
+  <div class="dialog-corps">
+    <div class="dialog-tete">
+      <h2 id="titre-formulaire">Devenir partenaire</h2>
+      <button type="button" class="fermer" aria-label="Fermer" data-fermer><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+    </div>
+
+    <form id="formulaire-partenaire">
+      <p>Laissez-nous vos coordonnées et un message : nous vous recontactons rapidement.</p>
+      <div class="champs">
+        <div class="champ large">
+          <label for="f-entreprise">Entreprise *</label>
+          <input id="f-entreprise" name="entreprise" type="text" maxlength="150" required autocomplete="organization">
+        </div>
+        <div class="champ">
+          <label for="f-prenom">Prénom *</label>
+          <input id="f-prenom" name="prenom" type="text" maxlength="100" required autocomplete="given-name">
+        </div>
+        <div class="champ">
+          <label for="f-nom">Nom *</label>
+          <input id="f-nom" name="nom" type="text" maxlength="100" required autocomplete="family-name">
+        </div>
+        <div class="champ large">
+          <label for="f-email">E-mail *</label>
+          <input id="f-email" name="email" type="email" maxlength="150" required autocomplete="email">
+          <small>Pour que nous puissions vous répondre.</small>
+        </div>
+        <div class="champ large">
+          <label for="f-message">Message *</label>
+          <textarea id="f-message" name="message" maxlength="5000" required></textarea>
+        </div>
+        <div class="champ large">
+          <label for="f-pdf">Document PDF (facultatif)</label>
+          <input id="f-pdf" name="pdf" type="file" accept="application/pdf,.pdf">
+          <small>Par exemple votre offre ou votre logo en PDF. 5 Mo maximum.</small>
+        </div>
+        <div class="piege" aria-hidden="true">
+          <label for="f-site">Ne pas remplir</label>
+          <input id="f-site" name="site_web" type="text" tabindex="-1" autocomplete="off">
+        </div>
+      </div>
+      <p class="mention">* Champs obligatoires. Vos données servent uniquement à traiter votre demande. <a href="confidentialite.html">Confidentialité</a></p>
+      <button type="submit" class="btn">Envoyer ma demande</button>
+      <p class="statut" role="status" aria-live="polite"></p>
+    </form>
+
+    <div id="merci" hidden>
+      <span class="display">Merci !</span>
+      <p>Votre demande a bien été envoyée. Nous vous recontactons très prochainement.</p>
+      <button type="button" class="btn" data-fermer>Fermer</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- ===== Compteur de visites anonyme + envoi du formulaire ===== -->
 <script>
   (function () {
     var URL_COMPTEUR = 'https://script.google.com/macros/s/AKfycbz6dVjjcvVd9gifZL4TokapeXn8eh9CIlnmVOBGei50cvgvOvg5ir989EvcuQIWOM5TFw/exec';
+    var EMAIL_CONTACT = 'concours2029.bremblens.romanel@gmail.com';
+    var TAILLE_MAX = 5 * 1024 * 1024;
     // On ne compte que sur le site en ligne (pas pendant les tests sur l'ordinateur)
-    if (!/\.github\.io$/.test(window.location.hostname)) return;
-    try {
-      fetch(URL_COMPTEUR + '?t=partenaires', { mode: 'no-cors', keepalive: true, cache: 'no-store' });
-    } catch (e) { /* le compteur ne doit jamais bloquer la page */ }
+    var enLigne = /\.github\.io$/.test(window.location.hostname);
+
+    function compter(type) {
+      if (!enLigne) return;
+      try {
+        fetch(URL_COMPTEUR + '?t=' + type, { mode: 'no-cors', keepalive: true, cache: 'no-store' });
+      } catch (e) { /* le compteur ne doit jamais bloquer la page */ }
+    }
+    compter('partenaires');
+
+    var dialogue = document.getElementById('form-partenaire');
+    var form = document.getElementById('formulaire-partenaire');
+    var merci = document.getElementById('merci');
+    var statut = form.querySelector('.statut');
+    var envoyer = form.querySelector('button[type="submit"]');
+
+    function ouvrir() {
+      form.hidden = false;
+      merci.hidden = true;
+      statut.textContent = '';
+      if (typeof dialogue.showModal === 'function') { dialogue.showModal(); } else { dialogue.setAttribute('open', ''); }
+      compter('devenir');
+    }
+    function fermer() {
+      if (typeof dialogue.close === 'function') { dialogue.close(); } else { dialogue.removeAttribute('open'); }
+    }
+    document.querySelectorAll('[data-ouvrir-formulaire]').forEach(function (b) { b.addEventListener('click', ouvrir); });
+    dialogue.querySelectorAll('[data-fermer]').forEach(function (b) { b.addEventListener('click', fermer); });
+    dialogue.addEventListener('click', function (e) { if (e.target === dialogue) fermer(); });
+
+    function erreur(texte) {
+      statut.textContent = texte + ' ';
+      var lien = document.createElement('a');
+      lien.href = 'mailto:' + EMAIL_CONTACT;
+      lien.textContent = 'Écrivez-nous directement par e-mail.';
+      statut.appendChild(lien);
+    }
+
+    function lirePdf(fichier) {
+      return new Promise(function (ok, ko) {
+        var lecteur = new FileReader();
+        lecteur.onload = function () { ok(String(lecteur.result).split(',')[1]); };
+        lecteur.onerror = ko;
+        lecteur.readAsDataURL(fichier);
+      });
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      var champs = form.elements;
+      var fichier = champs['pdf'].files[0];
+      if (fichier && !/\.pdf$/i.test(fichier.name)) { statut.textContent = 'Le document doit être un fichier PDF.'; return; }
+      if (fichier && fichier.size > TAILLE_MAX) { statut.textContent = 'Le PDF ne doit pas dépasser 5 Mo.'; return; }
+
+      var donnees = {
+        entreprise: champs['entreprise'].value,
+        prenom: champs['prenom'].value,
+        nom: champs['nom'].value,
+        email: champs['email'].value,
+        message: champs['message'].value,
+        site_web: champs['site_web'].value
+      };
+      envoyer.disabled = true;
+      statut.textContent = 'Envoi en cours…';
+
+      (fichier ? lirePdf(fichier) : Promise.resolve(null))
+        .then(function (base64) {
+          if (base64) donnees.pdf = { nom: fichier.name, data: base64 };
+          return fetch(URL_COMPTEUR, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(donnees)
+          });
+        })
+        .then(function (reponse) { return reponse.json(); })
+        .then(function (resultat) {
+          if (resultat && resultat.ok) {
+            form.reset();
+            statut.textContent = '';
+            form.hidden = true;
+            merci.hidden = false;
+          } else {
+            erreur((resultat && resultat.erreur) || 'Une erreur est survenue.');
+          }
+        })
+        .catch(function () { erreur("L'envoi n'a pas fonctionné."); })
+        .then(function () { envoyer.disabled = false; });
+    });
   })();
 </script>
 
