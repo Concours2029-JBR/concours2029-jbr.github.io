@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jeunesse de Bremblens-Romanel//Candidature Concours de tambours 2
+ 029//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afterwork-20270423@concours2029-jbr.github.io
+DTSTAMP:20261207T200000Z
+DTSTART:20270423T170000Z
+DTEND:20270424T020000Z
+SUMMARY:Soirée afterwork – Candidature Concours de tambours 2029
+LOCATION:Stand de tir\, Romanel-sur-Morges
+DESCRIPTION:Soirée afterwork de la Jeunesse de Bremblens-Romanel pour sout
+ enir sa candidature au Concours de tambours 2029.\n\nInfos : https://conco
+ urs2029-jbr.github.io/
+URL:https://concours2029-jbr.github.io/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jeunesse de Bremblens-Romanel//Candidature Concours de tambours 2
+ 029//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:backyard-20270417@concours2029-jbr.github.io
+DTSTAMP:20261207T200000Z
+DTSTART:20270417T070000Z
+DTEND:20270417T180000Z
+SUMMARY:Backyard – Candidature Concours de tambours 2029
+LOCATION:Stand de tir\, Romanel-sur-Morges
+DESCRIPTION:Backyard : une boucle de 6\,25 km par heure jusqu'au dernier co
+ ureur. Il n'en restera qu'UN !\n\nInfos : https://concours2029-jbr.github.
+ io/
+URL:https://concours2029-jbr.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:soiree-bar-20270417@concours2029-jbr.github.io
+DTSTAMP:20261207T200000Z
+DTSTART:20270417T183000Z
+DTEND:20270418T020000Z
+SUMMARY:Soirée bar après la Backyard
+LOCATION:Stand de tir\, Romanel-sur-Morges
+DESCRIPTION:Soirée bar après la Backyard\, pour soutenir la candidature a
+ u Concours de tambours 2029.\n\nInfos : https://concours2029-jbr.github.io
+ /
+URL:https://concours2029-jbr.github.io/
+END:VEVENT
+END:VCALENDAR
