@@ -5,10 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nos partenaires – Concours de tambours 2029 – Jeunesse de Bremblens-Romanel</title>
 <meta name="description" content="Les partenaires de la candidature de la Jeunesse de Bremblens-Romanel au Concours de tambours 2029, et le dossier de sponsoring à télécharger.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 <style>
+  /* Polices hébergées sur ce site (aucune connexion à Google Fonts) */
+  @font-face { font-family: 'Luckiest Guy'; font-weight: 400; font-display: swap; src: url('fonts/luckiest-guy-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 400; font-display: swap; src: url('fonts/nunito-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url('fonts/nunito-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url('fonts/nunito-latin-800-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Nunito'; font-weight: 900; font-display: swap; src: url('fonts/nunito-latin-900-normal.woff2') format('woff2'); }
+
   :root {
     --rose: #E5416A;
     --rose-fonce: #C42652;
@@ -188,6 +192,8 @@
     font-weight: 800;
   }
   footer .display { color: var(--vert); text-shadow: 2px 2px 0 var(--vert-fonce); font-size: 26px; display: block; margin-bottom: 4px; }
+  .confidentialite { max-width: 560px; margin: 18px auto 0; font-size: 14px; font-weight: 700; line-height: 1.5; }
+  .confidentialite strong { display: block; font-size: 15px; margin-bottom: 4px; }
 
   nav a[aria-current="page"] { color: var(--vert); }
   header.petit { padding: 28px 0 34px; }
@@ -300,8 +306,24 @@
   <div class="wrap">
     <span class="display">Jeunesse de Bremblens-Romanel</span>
     Candidate au Concours de tambours 2029
+    <p class="confidentialite">
+      <strong>Confidentialité</strong>
+      Ce site compte ses visites de manière anonyme : seuls des totaux par jour sont enregistrés (nombre de visites, visites via le QR code du flyer et visites de cette page), sans cookies ni aucune donnée personnelle. Le site est hébergé par GitHub Pages, qui peut enregistrer l'adresse IP des visiteurs pour des raisons de sécurité.
+    </p>
   </div>
 </footer>
+
+<!-- ===== Compteur de visites anonyme (totaux par jour dans Google Sheets) ===== -->
+<script>
+  (function () {
+    var URL_COMPTEUR = 'https://script.google.com/macros/s/AKfycbz6dVjjcvVd9gifZL4TokapeXn8eh9CIlnmVOBGei50cvgvOvg5ir989EvcuQIWOM5TFw/exec';
+    // On ne compte que sur le site en ligne (pas pendant les tests sur l'ordinateur)
+    if (!/\.github\.io$/.test(window.location.hostname)) return;
+    try {
+      fetch(URL_COMPTEUR + '?t=partenaires', { mode: 'no-cors', keepalive: true, cache: 'no-store' });
+    } catch (e) { /* le compteur ne doit jamais bloquer la page */ }
+  })();
+</script>
 
 </body>
 </html>
