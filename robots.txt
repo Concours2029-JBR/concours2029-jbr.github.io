@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://concours2029-jbr.github.io/sitemap.xml
