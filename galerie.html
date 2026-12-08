@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Galerie – Concours de tambours 2029 – Jeunesse de Bremblens-Romanel</title>
-<meta name="description" content="Galerie photos de la Jeunesse de Bremblens-Romanel : nos présences aux manifestations et nos événements pour la candidature au Concours de tambours 2029.">
+<title>Nos présences – Galerie – Concours de tambours 2029</title>
+<meta name="description" content="Nos présences aux manifestations en images : la Jeunesse de Bremblens-Romanel aux couleurs de sa candidature au Concours de tambours 2029.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CH">
 <meta property="og:site_name" content="Concours de tambours 2029 – Bremblens-Romanel">
-<meta property="og:title" content="Galerie photos – Concours de tambours 2029">
-<meta property="og:description" content="Nos présences aux manifestations et nos événements en images : la Jeunesse de Bremblens-Romanel en route vers le Concours de tambours 2029.">
+<meta property="og:title" content="Nos présences – Galerie – Concours de tambours 2029">
+<meta property="og:description" content="Nos présences aux manifestations en images : la Jeunesse de Bremblens-Romanel aux couleurs de sa candidature au Concours de tambours 2029.">
 <meta property="og:url" content="https://concours2029-jbr.github.io/galerie.html">
 <meta property="og:image" content="https://concours2029-jbr.github.io/images/apercu.png">
 <meta property="og:image:width" content="1200">
@@ -236,6 +236,7 @@
   .contact .btns { display: flex; flex-wrap: wrap; gap: 10px; }
   /* Galerie */
   .intro { max-width: 680px; }
+  nav a[aria-current="page"] { color: var(--vert); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 3px; }
   .mosaique { column-count: 2; column-gap: 10px; margin: 20px 0 8px; }
   @media (min-width: 700px) { .mosaique { column-count: 3; column-gap: 14px; } }
   .mosaique figure { break-inside: avoid; margin: 0 0 10px; }
@@ -270,15 +271,15 @@
 
 <header class="petit">
   <div class="wrap">
-    <h1 class="display">Galerie<span class="annee">Concours de tambours 2029</span></h1>
+    <h1 class="display">Nos présences<span class="annee">Galerie photos</span></h1>
   </div>
 </header>
 
 <nav aria-label="Navigation du site">
   <ul>
     <li><a href="index.html">Accueil</a></li>
-    <li><a href="#presences">Nos présences</a></li>
-    <li><a href="#evenements">Nos événements</a></li>
+    <li><a href="galerie.html" aria-current="page">Nos présences</a></li>
+    <li><a href="galerie-evenements.html">Nos événements</a></li>
     <li><a href="partenaires.html">Nos partenaires</a></li>
   </ul>
 </nav>
@@ -289,7 +290,6 @@
   <section id="presences">
     <div class="wrap">
       <p class="kicker">Sur la route de 2029</p>
-      <h2>Nos présences</h2>
       <p class="intro">Concours, girons, manifestations des sociétés amies : partout où nous passons, nous portons fièrement les couleurs de notre candidature.</p>
 
       <!-- Message affiché tant qu'il n'y a pas de photos : à supprimer à l'ajout des premières photos -->
@@ -309,24 +309,6 @@
       </figure>
       -->
       <div class="mosaique" data-galerie="Nos présences"></div>
-    </div>
-  </section>
-
-  <!-- ============ 2. NOS ÉVÉNEMENTS ============ -->
-  <section id="evenements">
-    <div class="wrap">
-      <p class="kicker">Afterworks, Backyard et compagnie</p>
-      <h2>Nos événements</h2>
-
-      <!-- Message affiché tant qu'il n'y a pas de photos : à supprimer à l'ajout des premières photos -->
-      <div class="vide-galerie">
-        <div class="notes-vide" aria-hidden="true"><svg viewBox="0 0 40 60" fill="#E5416A"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg><svg viewBox="0 0 40 60" fill="#8CC63F"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg><svg viewBox="0 0 40 60" fill="#E5416A"><ellipse cx="13" cy="48" rx="10" ry="7.5" transform="rotate(-20 13 48)"/><rect x="20" y="6" width="4" height="42"/><path d="M24 6 C30 14 40 17 36 32 C34 23 30 21 24 20 Z"/></svg></div>
-        <span class="display">Ici, c'est encore le calme avant la fête…</span>
-        <p>Cette galerie n'attend plus que vous ! Venez à nos événements et aidez-nous à la remplir de souvenirs. Premier rendez-vous : <strong>vendredi 9 avril 2027</strong> pour notre soirée afterwork.</p>
-        <a class="btn" href="index.html#dates">Voir nos prochains rendez-vous</a>
-      </div>
-
-      <div class="mosaique" data-galerie="Nos événements"></div>
     </div>
   </section>
 
