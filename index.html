@@ -120,6 +120,10 @@
   }
   .info span { display: block; font-size: 13px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; color: var(--rose-fonce); }
   .info strong { font-size: 18px; font-weight: 900; }
+  .info small { display: block; font-size: 15px; font-weight: 700; color: #555; margin-top: 2px; }
+  .lien-carte { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 4px; color: var(--rose-fonce); font-weight: 900; text-decoration: underline; text-underline-offset: 3px; }
+  .lien-carte:hover, .lien-carte:focus { text-decoration-thickness: 3px; }
+  .acces { margin: 6px 0 8px; }
 
   ol.etapes { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; counter-reset: etape; }
   ol.etapes li {
@@ -275,7 +279,7 @@
       <p class="rebours" id="rebours-encours" hidden><span class="rebours-titre">C'est parti ! La Backyard est en cours.</span></p>
 
       <div class="infos">
-        <div class="info"><span>Lieu</span><strong>Stand de tir, Romanel-sur-Morges</strong></div>
+        <div class="info"><span>Lieu</span><strong>Stand de tir, Romanel-sur-Morges</strong><small>Chem. du Stand 2a, 1122 Romanel-sur-Morges</small><a class="lien-carte" href="https://maps.app.goo.gl/Hjyhh1qEyy5zUMmi8" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Voir l'itinéraire</a></div>
         <div class="info"><span>Course</span><strong>9 h – 20 h</strong></div>
         <div class="info"><span>Après l'effort</span><strong>Soirée bar dès 20 h 30</strong></div>
       </div>
@@ -341,6 +345,7 @@
         <div class="date vedette"><span class="jour">17</span><div><strong>Samedi 17 avril 2027</strong><small>Backyard 9 h – 20 h · Soirée bar dès 20 h 30</small><br><a class="agenda" href="agenda/backyard-17-avril-2027.ics"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/><line x1="12" y1="14" x2="12" y2="18"/><line x1="10" y1="16" x2="14" y2="16"/></svg>Ajouter à mon agenda</a></div></div>
         <div class="date"><span class="jour">23</span><div><strong>Vendredi 23 avril 2027</strong><small>Soirée afterwork – dès 19 h</small><br><a class="agenda" href="agenda/afterwork-23-avril-2027.ics"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="11" x2="21" y2="11"/><line x1="12" y1="14" x2="12" y2="18"/><line x1="10" y1="16" x2="14" y2="16"/></svg>Ajouter à mon agenda</a></div></div>
       </div>
+      <p class="acces"><a class="btn" href="https://maps.app.goo.gl/Hjyhh1qEyy5zUMmi8" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Itinéraire vers le stand de tir</a><br><small>Chem. du Stand 2a, 1122 Romanel-sur-Morges</small></p>
     </div>
   </section>
 
